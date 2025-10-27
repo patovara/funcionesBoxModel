@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <form class="controls" action="#" onsubmit="return false;">
+            <h2>Controles del modelo de caja</h2>
+
+            <label>
+                Width: <span class="value" id="value-width">200px</span>
+                <input type="range" id="input-width" data-prop="width" min="0" max="800" step="1" value="200">
+            </label>
+
+            <label>
+                Height: <span class="value" id="value-height">150px</span>
+                <input type="range" id="input-height" data-prop="height" min="0" max="600" step="1" value="150">
+            </label>
+
+            <label>
+                Padding: <span class="value" id="value-padding">20px</span>
+                <input type="range" id="input-padding" data-prop="padding" min="0" max="150" step="1" value="20">
+            </label>
+
+            <label>
+                Margin: <span class="value" id="value-margin">20px</span>
+                <input type="range" id="input-margin" data-prop="margin" min="0" max="150" step="1" value="20">
+            </label>
+
+            <label>
+                Border (px): <span class="value" id="value-border">4px</span>
+                <input type="range" id="input-border" data-prop="border" min="0" max="60" step="1" value="4">
+            </label>
+
+            <label>
+                Box sizing:
+                <select id="select-boxsizing">
+                    <option value="content-box">content-box</option>
+                    <option value="border-box">border-box</option>
+                </select>
+            </label>
+
+            <p class="note">Mueve las barras para ver cómo cambian padding, margin, width, height y border. Cambia el box-sizing para alternar entre content-box y border-box.</p>
+        </form>
+    </div>
+
+    <main class="preview">
+        <div class="modelbox" id="modelbox">
+            <p>Contenido</p>
+        </div>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
